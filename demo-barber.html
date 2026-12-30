@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Switchback Barber Co. (demo site)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+:root { --red: #7d1f1a; --cream: #fbeed6; --navy: #16315a; --ink: #26130f; }
+* { box-sizing: border-box; margin: 0; }
+body { font: 400 1.1rem/1.6 "Roboto Slab", Rockwell, Georgia, serif; color: var(--ink); background: #fff; }
+.wrap { width: min(60rem, 100% - 2.5rem); margin-inline: auto; }
+.note { background: #000; color: #fff; text-align: center; padding: .6rem 1rem; font-size: .95rem; }
+.note a { color: #fff; }
+.pole { height: 1.4rem; background: repeating-linear-gradient(115deg, #fff 0 2rem, #b3261e 2rem 4rem, #fff 4rem 6rem, #1c3f73 6rem 8rem); }
+.hero { background: var(--red); color: var(--cream); padding-block: clamp(4rem, 12vw, 8rem); }
+h1 { font-size: clamp(3rem, 11vw, 7rem); font-weight: 900; line-height: .95; letter-spacing: -.03em; }
+.hero p { font-size: 1.35rem; margin-top: 1.4rem; }
+.btn { display: inline-block; margin: 1.8rem .8rem 0 0; padding: .85rem 1.4rem; background: var(--cream); color: var(--red); font-weight: 700; text-decoration: none; }
+.btn:hover { background: #fff; }
+:focus-visible { outline: 3px solid #1c6fd6; outline-offset: 3px; }
+section { padding-block: clamp(3rem, 8vw, 5.5rem); }
+h2 { font-size: clamp(1.9rem, 5vw, 2.8rem); font-weight: 900; line-height: 1.1; }
+.cuts { list-style: none; padding: 0; margin-top: 1.6rem; }
+.cuts li { display: flex; align-items: baseline; gap: .8rem; font-size: 1.25rem; padding-block: .6rem; }
+.cuts li::before { content: ""; order: 1; flex: 1; border-bottom: 3px dotted #c9a9a0; }
+.cuts b { order: 2; }
+.visit { background: var(--navy); color: #fff; }
+.visit .wrap { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; }
+.visit p { margin-top: 1rem; }
+.visit a { color: #fff; }
+table { margin-top: 1rem; border-collapse: collapse; width: 100%; max-width: 24rem; }
+th, td { text-align: left; font-weight: 400; padding: .4rem 0; }
+td { text-align: right; }
+footer { padding-block: 1.6rem; font-size: .95rem; }
+@media (max-width: 42rem) { .visit .wrap { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<div class="note">Demo site for a made-up business. <a href="index.html">Get one like it from Iyare</a></div>
+<div class="pole"></div>
+
+<header class="hero">
+  <div class="wrap">
+    <h1>Switchback Barber&nbsp;Co.</h1>
+    <p>Walk in, sit down, look sharp.</p>
+    <a class="btn" href="tel:+19405550142">Call 940-555-0142</a>
+    <a class="btn" href="#visit">Hours and location</a>
+  </div>
+</header>
+
+<main>
+  <section>
+    <div class="wrap">
+      <h2>Cuts and prices</h2>
+      <ul class="cuts">
+        <li>Haircut <b>$25</b></li>
+        <li>Haircut and beard <b>$35</b></li>
+        <li>Skin fade <b>$30</b></li>
+        <li>Kids 12 and under <b>$18</b></li>
+        <li>Hot towel shave <b>$28</b></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="visit" id="visit">
+    <div class="wrap">
+      <div>
+        <h2>Find the shop</h2>
+        <p>100 Example Street<br>Your Town, Texas</p>
+        <p>Free parking behind the building. Walk-ins are welcome all day, or call ahead and we'll hold a chair.</p>
+      </div>
+      <div>
+        <h2>Hours</h2>
+        <table>
+          <tr><th scope="row">Tuesday to Friday</th><td>8 AM to 5 PM</td></tr>
+          <tr><th scope="row">Saturday</th><td>8 AM to 3 PM</td></tr>
+          <tr><th scope="row">Sunday and Monday</th><td>Closed</td></tr>
+        </table>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="wrap">Switchback Barber Co. is not a real business. This page is a design demo by Iyare Iyamu.</footer>
+</body>
+</html>
